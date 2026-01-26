@@ -98,9 +98,15 @@ The app works fully offline using local data only, with no APIs or databases req
     4 - flutter run
 
 🧪 Example Validation Logic
+
+    visual message on the screen
+    
     if (fromStation == toStation) {
+    
       showError("Please select two different stations");
+      
       return;
+      
     }
 
 
@@ -118,4 +124,5 @@ The app works fully offline using local data only, with no APIs or databases req
 🤝 Contributing
 
   Contributions are welcome!
+  
   Feel free to open an issue or submit a pull request.
